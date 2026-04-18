@@ -1,0 +1,177 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fef6e4;
+    color: #2f2f2f;
+  }
+  
+  /* Hero Section */
+  .about-hero {
+    background: url('../images/about-hero.jpg') center/cover no-repeat;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+  }
+  
+  .about-hero::before {
+    content: '';
+    position: absolute;
+    background: rgba(0, 0, 0, 0.4);
+    inset: 0;
+  }
+  
+  .hero-text {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+  }
+  
+  .hero-text h1 {
+    font-size: 3rem;
+    color: #fdd835;
+    animation: fadeInDown 1s ease;
+  }
+  
+  .hero-text p {
+    font-size: 1.2rem;
+    color: #fff;
+    margin-top: 1rem;
+    animation: fadeInUp 1.2s ease;
+  }
+  
+  /* About Sections */
+  .about-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: auto;
+    gap: 2rem;
+  }
+  
+  .about-text {
+    flex: 1;
+    animation: fadeInUp 1s ease;
+  }
+  
+  .about-text h2 {
+    color: #ff6f61;
+    margin-bottom: 1rem;
+  }
+  
+  .about-text p,
+  .about-text ul {
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+  
+  .about-text ul {
+    padding-left: 1.2rem;
+    list-style: none;
+  }
+  
+  .about-text ul li {
+    margin-bottom: 0.5rem;
+  }
+  
+  .about-image {
+    flex: 1;
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+  }
+  
+  .about-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  
+  .about-image img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  }
+  
+  /* Why Choose Us */
+  .why-choose {
+    padding: 4rem 2rem;
+    background-color: #fff;
+    max-width: 900px;
+    margin: 2rem auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    text-align: center;
+  }
+  
+  .why-choose h2 {
+    color: #00bcd4;
+    margin-bottom: 1rem;
+  }
+  
+  .why-choose p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+  
+  /* Animations */
+  @keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes slideInLeft {
+    from { transform: translateX(-50px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+  }
+  
+  @keyframes slideInRight {
+    from { transform: translateX(50px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+  }
+  
+  .slide-in-left {
+    animation: slideInLeft 1s ease forwards;
+  }
+  
+  .slide-in-right {
+    animation: slideInRight 1s ease forwards;
+  }
+  
+  .fade-in {
+    animation: fadeIn 1.2s ease forwards;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .about-section,
+    .about-section.reverse {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .about-image img {
+      max-width: 100%;
+    }
+  }
+  

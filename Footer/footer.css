@@ -1,0 +1,108 @@
+/* Gradient Footer Styling */
+.site-footer {
+    background: linear-gradient(to right, #00bcd4, #ff6f61); /* Aqua Blue to Coral Orange */
+    color: white;
+    padding: 2rem 2rem 1rem;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 1rem;
+  }
+  
+  .footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+  
+  .footer-about h2 {
+    color: #fdd835; /* Lemon Yellow for title */
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .footer-about p {
+    line-height: 1.6;
+    max-width: 300px;
+  }
+  
+  .footer-links h3,
+  .footer-contact h3 {
+    color: #fdd835;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .footer-links ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-links li {
+    margin-bottom: 0.3rem;
+  }
+  
+  .footer-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .footer-links a:hover {
+    color: #f9f9f9;
+    transform: translateX(5px);
+  }
+  
+  .footer-contact p {
+    margin: 0.3rem 0;
+  }
+  
+  /* Social Media Icons */
+  .footer-social {
+    margin-top: 1rem;
+  }
+  
+  .footer-social h3 {
+    color: #fdd835; /* Lemon Yellow */
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .social-icon {
+    display: inline-block;
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .social-icon:hover {
+    transform: scale(1.2);
+  }
+  
+  .social-icon.facebook:hover {
+    color: #3b5998; /* Facebook blue */
+  }
+  
+  .social-icon.instagram:hover {
+    color: #e4405f; /* Instagram pink */
+  }
+  
+  .social-icon.youtube:hover {
+    color: #ff0000; /* YouTube red */
+  }
+  
+  /* Footer Bottom */
+  .footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 2rem;
+    padding-top: 1rem;
+    font-size: 0.9rem;
+    color: #e0e0e0;
+  }
+  

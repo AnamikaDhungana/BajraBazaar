@@ -1,0 +1,156 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.body_class {
+  font-family: 'Times New Roman', Times, serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fef6e4;
+  color: #2f2f2f;
+  /* Removed margin-bottom: 100px; - this was causing the issue */
+  
+  /* Added flexbox layout to fix footer positioning */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Make main content grow to fill available space */
+main {
+  flex: 1;
+  padding-bottom: 40px; /* Add some spacing before footer */
+}
+
+/* Ensure footer container sticks to bottom */
+#footer-container {
+  margin-top: auto;
+}
+
+.product-section {
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 1200px;
+}
+
+.category-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #ff6f61;
+  text-decoration: underline;
+  text-decoration-color: #00bcd4;
+  margin-bottom: 30px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  justify-content: center;
+}
+
+.product-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-item img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.product-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2f2f2f;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.product-price {
+  font-size: 1rem;
+  color: #5a5a5a;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.add-to-cart-btn {
+  background-color: #00bcd4; /* Aqua Blue */
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin-top: auto;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #009cb1;
+  transform: scale(1.05);
+}
+
+/* Notification styles for login reminders */
+.notification {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.notification a {
+  color: #0056b3;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.notification a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive design adjustments */
+@media (max-width: 1200px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .product-section {
+    margin: 10px;
+    padding: 15px;
+  }
+  
+  .category-title {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+}
+
+/* Left: Image Section */
+.image-section {
+  flex: 1;
+  background: url('../Images/Login_image.jpg') no-repeat center center;
+  background-size: cover;
+}
+
+/* Right: Form Section */
+.login-container {
+  flex: 1;
+  background-color: #f9f9f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Form Box */
+.login-form {
+  width: 100%;
+  max-width: 400px;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.login-form h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #2f2f2f;
+  text-align: center;
+}
+
+/* Description text */
+.login-form > p {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Labels & Inputs */
+.login-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #333;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff6f61;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #e85a4f;
+  transform: scale(1.05);
+}
+
+/* Links */
+.login-form a {
+  color: #ff6f61;
+  text-decoration: none;
+}
+
+.login-form a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Forgot Password Link */
+.forgot-password {
+  text-align: right;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* Reset Info */
+.reset-info {
+  background-color: #f8f9fa;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border-left: 3px solid #ff6f61;
+  text-align: left;
+  font-size: 14px;
+}
